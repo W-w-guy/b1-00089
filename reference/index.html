@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明远实业集团有限公司 | 多事业部集团官网</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main">跳到正文</a>
+<header class="hdr">
+  <span class="brand" id="brand">明远实业集团有限公司</span>
+  <nav aria-label="main">
+    <a id="navHome" href="?view=home">首页</a>
+    <a id="navDiv" href="?view=divisions">事业部</a>
+    <a id="navNews" href="?view=news">新闻</a>
+    <a id="navJobs" href="?view=jobs">招聘</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="view-home" class="view">
+    <h1 id="h1">多事业部集团官网</h1>
+    <p id="lead">集团下设 4 个事业部，新闻与招聘内容全部由 data.json 驱动。</p>
+    <div class="cards" id="homeCards"></div>
+  </section>
+  <section id="view-divisions" class="view" hidden>
+    <h2>事业部</h2>
+    <div class="tabs" id="divTabs"></div>
+    <div id="divPanel" class="panel"></div>
+  </section>
+  <section id="view-news" class="view" hidden>
+    <h2>新闻</h2>
+    <div class="toolbar">
+      <label for="newsYear">年份</label><select id="newsYear"></select>
+      <label for="newsDiv">事业部</label><select id="newsDiv"></select>
+      <label for="newsSort">排序</label><select id="newsSort"></select>
+    </div>
+    <p id="newsCount" aria-live="polite"></p>
+    <table id="newsTbl"><thead><tr><th>编号</th><th>标题</th><th>事业部</th><th>日期</th><th>状态</th></tr></thead><tbody id="newsBody"></tbody></table>
+    <p id="newsEmpty" hidden>没有符合条件的新闻。</p>
+    <div class="pager"><button id="newsPrev" type="button">上一页</button><span id="newsPage"></span><button id="newsNext" type="button">下一页</button></div>
+  </section>
+  <section id="view-jobs" class="view" hidden>
+    <h2>招聘</h2>
+    <div class="toolbar">
+      <label for="jobQ">搜索</label><input id="jobQ" type="search" autocomplete="off">
+      <label for="jobDiv">事业部</label><select id="jobDiv"></select>
+    </div>
+    <p id="jobCount" aria-live="polite"></p>
+    <ul id="jobList"></ul>
+    <p id="jobEmpty" hidden>没有符合条件的岗位。</p>
+    <form id="applyForm" novalidate>
+      <h3>投递简历</h3>
+      <div class="fld"><label for="apName">姓名</label><input id="apName" name="name"></div>
+      <div class="fld"><label for="apPhone">手机号</label><input id="apPhone" name="phone" inputmode="numeric"></div>
+      <div class="fld"><label for="apJob">岗位</label><select id="apJob" name="job"></select></div>
+      <div class="fld"><label for="apNote">说明（选填）</label><textarea id="apNote" name="note"></textarea></div>
+      <p id="apErr" role="alert" aria-live="assertive"></p>
+      <button id="apSubmit" type="submit">提交</button>
+    </form>
+    <p id="apReceipt" hidden></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

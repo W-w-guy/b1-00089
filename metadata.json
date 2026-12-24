@@ -1,0 +1,258 @@
+{
+ "code": "00089",
+ "scene": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "专家",
+ "pid": "8368",
+ "title": "B1 Visual Coding 网站开发·企业官网·专家·#00089",
+ "topic": "一家多事业部集团的官网——事业部切换、新闻与招聘三块，内容全部由 JSON 驱动。",
+ "topic_en": "A multi-division industrial group website: division switcher, news and careers, all content driven by JSON.",
+ "company": "明远实业集团有限公司",
+ "industry": "多事业部集团",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11",
+  "F12",
+  "F13",
+  "F14"
+ ],
+ "keywords": [
+  "多事业部集团",
+  "事业部",
+  "新闻",
+  "招聘",
+  "智能制造",
+  "新能源",
+  "生命科学",
+  "数字科技"
+ ],
+ "data_rows": 24,
+ "data_parts": {
+  "divisions": 4,
+  "news": 12,
+  "jobs": 8
+ },
+ "data": {
+  "divisions": [
+   {
+    "id": "D1",
+    "name": "智能制造事业部",
+    "short": "智能制造",
+    "head": "陈立",
+    "people": 1200,
+    "revenue_m": 860,
+    "city": "苏州",
+    "intro": "提供自动化产线与工业机器人集成"
+   },
+   {
+    "id": "D2",
+    "name": "新能源事业部",
+    "short": "新能源",
+    "head": "周航",
+    "people": 860,
+    "revenue_m": 1240,
+    "city": "常州",
+    "intro": "聚焦储能系统与光伏部件"
+   },
+   {
+    "id": "D3",
+    "name": "生命科学事业部",
+    "short": "生命科学",
+    "head": "林越",
+    "people": 340,
+    "revenue_m": 420,
+    "city": "上海",
+    "intro": "生物试剂与检测耗材供应"
+   },
+   {
+    "id": "D4",
+    "name": "数字科技事业部",
+    "short": "数字科技",
+    "head": "赵宁",
+    "people": 210,
+    "revenue_m": 180,
+    "city": "杭州",
+    "intro": "工业软件与数据平台"
+   }
+  ],
+  "news": [
+   {
+    "id": "N-2026-01",
+    "year": 2026,
+    "division": "D1",
+    "title": "苏州智能工厂二期投产",
+    "date": "2026-02-18",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2026-02",
+    "year": 2026,
+    "division": "D2",
+    "title": "储能系统通过新版安全认证",
+    "date": "2026-02-26",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2026-03",
+    "year": 2026,
+    "division": "D4",
+    "title": "数据平台 3.0 发布",
+    "date": "2026-03-05",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2026-04",
+    "year": 2026,
+    "division": "D3",
+    "title": "检测耗材新产线试运行",
+    "date": "2026-03-12",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2026-05",
+    "year": 2026,
+    "division": "D1",
+    "title": "与本地院校共建实训基地",
+    "date": "2026-03-20",
+    "status": "草稿"
+   },
+   {
+    "id": "N-2025-01",
+    "year": 2025,
+    "division": "D2",
+    "title": "光伏部件出货量突破 200 万件",
+    "date": "2025-11-08",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2025-02",
+    "year": 2025,
+    "division": "D4",
+    "title": "获得工业软件年度创新奖",
+    "date": "2025-10-16",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2025-03",
+    "year": 2025,
+    "division": "D3",
+    "title": "参与制定行业检测标准",
+    "date": "2025-09-02",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2025-04",
+    "year": 2025,
+    "division": "D1",
+    "title": "机器人产线交付第 100 套",
+    "date": "2025-07-21",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2025-05",
+    "year": 2025,
+    "division": "D2",
+    "title": "常州基地光伏车间开工",
+    "date": "2025-05-30",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2024-01",
+    "year": 2024,
+    "division": "D4",
+    "title": "集团数据中台一期上线",
+    "date": "2024-12-11",
+    "status": "已发布"
+   },
+   {
+    "id": "N-2024-02",
+    "year": 2024,
+    "division": "D3",
+    "title": "上海实验室通过资质评审",
+    "date": "2024-08-19",
+    "status": "已发布"
+   }
+  ],
+  "jobs": [
+   {
+    "id": "J-01",
+    "title": "前端工程师",
+    "division": "D4",
+    "city": "杭州",
+    "headcount": 3,
+    "status": "open"
+   },
+   {
+    "id": "J-02",
+    "title": "后端工程师",
+    "division": "D4",
+    "city": "杭州",
+    "headcount": 2,
+    "status": "open"
+   },
+   {
+    "id": "J-03",
+    "title": "电气工程师",
+    "division": "D1",
+    "city": "苏州",
+    "headcount": 4,
+    "status": "open"
+   },
+   {
+    "id": "J-04",
+    "title": "机械设计工程师",
+    "division": "D1",
+    "city": "苏州",
+    "headcount": 2,
+    "status": "open"
+   },
+   {
+    "id": "J-05",
+    "title": "电池测试工程师",
+    "division": "D2",
+    "city": "常州",
+    "headcount": 3,
+    "status": "open"
+   },
+   {
+    "id": "J-06",
+    "title": "质量工程师",
+    "division": "D2",
+    "city": "常州",
+    "headcount": 1,
+    "status": "open"
+   },
+   {
+    "id": "J-07",
+    "title": "实验员",
+    "division": "D3",
+    "city": "上海",
+    "headcount": 2,
+    "status": "open"
+   },
+   {
+    "id": "J-08",
+    "title": "项目助理",
+    "division": "D1",
+    "city": "苏州",
+    "headcount": 1,
+    "status": "closed"
+   }
+  ]
+ }
+}

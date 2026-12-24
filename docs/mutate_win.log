@@ -1,0 +1,7 @@
+[CAUGHT ] M01 新闻按事业部筛选失效 -> V14 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V14 F04 新闻按事业部筛选 行数=匹配数 | 事业部D1→4行(期望3=min(3,4)) count='共 12 条（全部 12 条）'
+[CAUGHT ] M02 日期升序变降序 -> V15 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V15 F05 排序 升序首行=最早 降序首行=最新 | date_asc首行=2026-03-20(期望2024-08-19) date_desc首行=2026-03-20(期望2026-03
+[CAUGHT ] M03 每页 4 -> 6 -> V16 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V13 F03 新闻按年筛选 行数=匹配数 | 年份2025→5行(期望4=min(5,4)) count='共 5 条（全部 12 条）'
+[CAUGHT ] M04 手机号 11 -> 10 位 -> V21 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V21 F11 表单校验 10 位手机号被拒 | apErr='' receipt_hidden=False
+[CAUGHT ] M05 下线岗位进入下拉 -> V20 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V20 F10 下线岗位不可投递 下拉不含 closed | 下拉岗位=['J-01', 'J-02', 'J-03', 'J-04', 'J-05', 'J-06', 'J-07', 'J-0
+[CAUGHT ] M06 改一个新闻编号 -> V31 必红 | data.json | 1 条 FAIL: [FAIL] [AC4] V31 sha256 与盘上文件逐位一致 | 不一致=['data.json']
+MUTATION 抓到 6/6（每条 CAUGHT = 故意改坏后 verify 正确地变红）
